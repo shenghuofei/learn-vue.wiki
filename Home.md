@@ -18,6 +18,21 @@ npm install vue-cli webpack || npm install -g @vue/cli  webpack
 vue init webpack hello-vue || vue create hello-vue
 cd hello-vue
 npm run serve # ready to go!
-# 安装依赖(bulma element-ui vue-strap可选)
-npm install sass-loader node-sass less-loader axios pug bulma style-loader css-loader file-loader vue-bulma-datepicker
+# 安装依赖(bulma vue-bulma-datepicker vue-strap可选)
+npm install sass-loader node-sass less-loader style-loader css-loader file-loader element-ui axios pug
+#使用element-ui最终main.js如下：
+import Vue from 'vue'
+import App from './App'
+import router from './router'
+import ElementUI from 'element-ui'
+import 'element-ui/lib/theme-chalk/index.css'
+Vue.config.productionTip = false
+Vue.use(ElementUI)
+/* eslint-disable no-new */
+new Vue({
+  el: '#app',
+  router,
+  components: { App },
+  template: '<App/>'
+})
 ```
