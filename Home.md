@@ -12,8 +12,8 @@
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 # 安装nodejs
 brew install nodejs
-安装vue-cli
-npm install vue-cli || npm install -g @vue/cli   
+安装vue-cli，webpack
+npm install vue-cli webpack || npm install -g @vue/cli  webpack 
 vue init webpack hello-vue || vue create hello-vue
 cd hello-vue
 npm run serve # ready to go!
