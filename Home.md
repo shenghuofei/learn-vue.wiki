@@ -8,8 +8,13 @@
 ### [pug 模板引擎文档](https://pugjs.org/zh-cn/api/getting-started.html)
 ### 开始项目		
 ```
-npm install -g @vue/cli
-vue create hello-vue
+# 安装brew
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+# 安装nodejs
+brew install nodejs
+安装vue-cli
+npm install vue-cli || npm install -g @vue/cli   
+vue init webpack hello-vue || vue create hello-vue
 cd hello-vue
 npm run serve # ready to go!
 ```
