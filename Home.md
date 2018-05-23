@@ -19,5 +19,5 @@ vue init webpack hello-vue || vue create hello-vue
 cd hello-vue
 npm run serve # ready to go!
 # 安装依赖
-npm install sass-loader node-sass less-loader axios pug bulma element-ui
+npm install sass-loader node-sass less-loader axios pug bulma element-ui style-loader css-loader file-loader
 ```
