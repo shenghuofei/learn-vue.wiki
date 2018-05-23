@@ -7,6 +7,7 @@
 ### [axios http请求使用文档](https://www.kancloud.cn/yunye/axios/234845)
 ### [pug 模板引擎文档](https://pugjs.org/zh-cn/api/getting-started.html)
 ### [开始项目实例(使用element-ui)](https://aotu.io/notes/2016/10/13/vue2/index.html)
+### [element-ui文档](http://element-cn.eleme.io/#/zh-CN/component/installation)
 ### 开始项目		
 ```
 # 安装brew
