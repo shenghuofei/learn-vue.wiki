@@ -8,6 +8,8 @@
 ### [pug 模板引擎文档](https://pugjs.org/zh-cn/api/getting-started.html)
 ### [开始项目实例(使用element-ui)](https://aotu.io/notes/2016/10/13/vue2/index.html)
 ### [element-ui文档](http://element-cn.eleme.io/#/zh-CN/component/installation)
+### [lodash文档]http://www.css88.com/doc/lodash/#_atobject-paths
+### [es6入门]http://es6.ruanyifeng.com/#docs/object
 ### 开始项目		
 ```
 # 安装brew
